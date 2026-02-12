@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Course & Coaching</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            line-height:1.6;
+            background:#f4f6f9;
+        }
+        header{
+            background:#1e3c72;
+            background:linear-gradient(to right,#1e3c72,#2a5298);
+            color:#fff;
+            padding:20px 0;
+        }
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+        }
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        nav h1{
+            font-size:24px;
+        }
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+        nav ul li a{
+            color:#fff;
+            text-decoration:none;
+            font-weight:bold;
+        }
+        .hero{
+            display:flex;
+            flex-wrap:wrap;
+            align-items:center;
+            padding:60px 0;
+        }
+        .hero-text{
+            flex:1;
+            min-width:280px;
+        }
+        .hero-text h2{
+            font-size:40px;
+            margin-bottom:20px;
+        }
+        .hero-text p{
+            font-size:18px;
+            margin-bottom:30px;
+        }
+        .btn{
+            display:inline-block;
+            background:#ff9800;
+            color:#fff;
+            padding:12px 25px;
+            border-radius:5px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+        .hero-img{
+            flex:1;
+            text-align:center;
+            min-width:280px;
+        }
+        .hero-img img{
+            width:80%;
+            max-width:400px;
+        }
+        section{
+            padding:60px 0;
+        }
+        .section-title{
+            text-align:center;
+            margin-bottom:40px;
+        }
+        .section-title h2{
+            font-size:32px;
+            color:#333;
+        }
+        .courses{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+        .course-card{
+            background:#fff;
+            padding:25px;
+            border-radius:8px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+        .course-card h3{
+            margin-bottom:15px;
+            color:#2a5298;
+        }
+        .course-card p{
+            margin-bottom:20px;
+        }
+        .features{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+        .feature-box{
+            background:#fff;
+            padding:25px;
+            border-radius:8px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+        .feature-box h3{
+            margin-bottom:10px;
+            color:#1e3c72;
+        }
+        .cta{
+            background:#2a5298;
+            color:#fff;
+            text-align:center;
+            padding:50px 20px;
+        }
+        .cta h2{
+            font-size:32px;
+            margin-bottom:20px;
+        }
+        footer{
+            background:#111;
+            color:#bbb;
+            text-align:center;
+            padding:20px 0;
+        }
+        footer p{
+            font-size:14px;
+        }
+        @media(max-width:768px){
+            .hero-text h2{
+                font-size:30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h1>EduCoach</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <div class="hero-text">
+                <h2>Learn Skills Online<br>From Expert Coaches</h2>
+                <p>Upgrade your career with industry-focused courses in Programming, Web Development, and more.</p>
+                <a href="#" class="btn">Enroll Now</a>
+            </div>
+            <div class="hero-img">
+                <img src="https://via.placeholder.com/400x300" alt="Online Learning">
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="courses">
+    <div class="container">
+        <div class="section-title">
+            <h2>Popular Courses</h2>
+        </div>
+        <div class="courses">
+            <div class="course-card">
+                <h3>Java Full Stack</h3>
+                <p>Learn Core Java, Advanced Java, Spring Boot & Projects.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+            <div class="course-card">
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript, React with real-time projects.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+            <div class="course-card">
+                <h3>Data Structures</h3>
+                <p>Master DSA for interviews with practical coding.</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <div class="container">
+        <div class="section-title">
+            <h2>Why Choose Us?</h2>
+        </div>
+        <div class="features">
+            <div class="feature-box">
+                <h3>Expert Mentors</h3>
+                <p>Learn from experienced professionals from the IT industry.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Live & Recorded Classes</h3>
+                <p>Attend live sessions or watch recordings anytime.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Placement Support</h3>
+                <p>Resume building, mock interviews & job assistance.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="contact">
+    <h2>Start Your Learning Journey Today</h2>
+    <p>Join thousands of students who transformed their careers.</p><br>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<footer>
+    <p>© 2026 EduCoach. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
